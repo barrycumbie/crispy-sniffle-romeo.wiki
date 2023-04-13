@@ -3,6 +3,7 @@
 *You presented with no guidelines. This was a nice practice run. Here's some considerations as you embark on your professional careers & will face plenty of standup, presentation, and similar sceanrios* ==> [...hardening...] ===>
 
 ## Outline
+- (a handout?)
 - (the screen: your repo, readme?... script ...what are we looking at?) 
 - INTRO: We are [each raise hand and say name], team name [significance in name?], working on an app called [name and explain]
 - VALUE PROPOSITION: [your epic?) 
