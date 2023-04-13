@@ -1,6 +1,21 @@
 # Post Hoc Presentation Guidelines.
 
-*You presented with no guidelines. This was a nice practice run. Here's some considerations as you embark on your professional careers & will face plenty of standup, presentation, and similar sceanrios*
+*You presented with no guidelines. This was a nice practice run. Here's some considerations as you embark on your professional careers & will face plenty of standup, presentation, and similar sceanrios* ==> [...hardening...] ===>
+
+## Outline
+- (the screen: your repo, readme?... script ...what are we looking at?) 
+- INTRO: We are [each raise hand and say name], team name [significance in name?], working on an app called [name and explain]
+- VALUE PROPOSITION: [your epic?) 
+> We help [target] to [achieve result/solve problem] by [service/product]
+> Example:
+> ”We help ecom stores 2x their monthly revenue with personalized email flows & campaigns”.
+> Simple. Concise. Profitable.
+- PRODUCT: APP
+- PROCESS
+- connecting the PIECES...class requirements, crud? all the keywords.
+
+
+
 
 ## Timeframe
 - 20 minutes max = Set up + presentation + questions + close out + extra time in case of emergency like losing power
