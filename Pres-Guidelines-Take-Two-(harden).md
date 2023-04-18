@@ -20,14 +20,33 @@
 - use my way or vary
 - anyone write code for computer => human => story
 - you've done a ton. Sell it!
+- A PRODUCT vs. a PROJECT. you created something. 
+
+### Order of things
+- Intro
+- App Demo
+- Under the hood
+![hqdefault](https://user-images.githubusercontent.com/22795694/232875160-7d8955ca-d83a-41ab-ada0-135837c9f091.jpg)
+- In Proactice
+- Process
+- Stack Plus
+- Conclude
+- Q/A
+
 
 ### Intro
 - Start talking right on time! "Good afternoon..."
   - (pull up your REPO/readme) 
   - talker and driver? 
 - Who we are (I'm Joe 🖐🏼  & I'm Sue 🖐🏼 ), team name, APP name
-- Value Proposition
+  - We are [each raise hand and say name], team name [significance in name?], working on an app called [name and explain]
+- Value Proposition (your epic) 
+  - We help [target] to [achieve result/solve problem] by [service/product] 
+  - Example: ”We help ecom stores 2x their monthly revenue with personalized email flows & campaigns”. Simple. Concise. Profitable.
 
+##
+
+ 
 
 
 
