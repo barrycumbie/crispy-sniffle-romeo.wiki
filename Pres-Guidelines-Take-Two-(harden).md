@@ -24,10 +24,10 @@
 
 ### Order of things
 - Intro
-- App Demo
-- Under the hood
+- APP Demo
+- Under the hood, the architecture & infrastructure 
 ![hqdefault](https://user-images.githubusercontent.com/22795694/232875160-7d8955ca-d83a-41ab-ada0-135837c9f091.jpg)
-- In Proactice
+- In Practice, an end-to-end example
 - Process
 - Stack Plus
 - Conclude
@@ -44,10 +44,36 @@
   - We help [target] to [achieve result/solve problem] by [service/product] 
   - Example: ”We help ecom stores 2x their monthly revenue with personalized email flows & campaigns”. Simple. Concise. Profitable.
 
-##
+## APP / Demo
+- non-technical language, for everyone!
+- The Problem you are fixing
+- User stories 
+- (skit?()
+- (user participation?) 
 
- 
+## Under the hood...the power!
+- now, technical language
+- each group: choose ONE to focus on and coordinate
+- CRUD, yes, but that is an elderly term
+- See our class doc: CAPSTACK 
 
+## in Practice, end-to-end example
+- user on APP...to code vue...to controller...to model...and back
+- use words... APP hosted on Render PaaS...Mongo Atlas...
 
+## The Process. "My Team is awesome"
+- each group: choose ONE to focus on and coordinate
+- See class doc: GitLand
+
+## StackPlus
+- extended CAPSTACK and GitLand and all
+- problem & a solution (a wiki page?) 
+
+## Conclude
+- legacy...to continue...to contribute: Sprint X
+- what you are proud of, learned 
+
+## Q/A 
+- put as issues, or in a wiki, live during presentation
 
 
