@@ -48,8 +48,10 @@ Infrastructure & Architecture
   - Settings: APP link, deployments
   - Workflow: Issue => Branch (issN) => P/R => Review => Resolve Conflicts => Merge => Check for Secrets => TEST...
   - Project Board, Kanban
+  - Wiki
   - Issues, verbose: priority, dev branch, assigned, review
   - Code Permalinks 
+  - Gists too
 - Agile
   - Roles: Product Owner, Scrum Master, Dev (Leadership!)
   - Artifacts: Product Backlog, Sprint Backlog, Burndown Chart
@@ -57,3 +59,4 @@ Infrastructure & Architecture
 - SCRUM
   - Sprints
   - Plan - Code - Build - Test 
+  - Digital artifacts 
