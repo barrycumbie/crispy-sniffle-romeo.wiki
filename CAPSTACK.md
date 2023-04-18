@@ -33,6 +33,7 @@ Infrastructure & Architecture
 - git
   - GitForWindows
   - git clone | pull | branch | status | add | commit -m | push | -set--upstream | ...
+  - .gitIgnore
 - bash cli 
   - navigate, touch, mkdir, open directory 
 - shortcuts galore!
