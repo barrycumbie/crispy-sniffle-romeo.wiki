@@ -38,7 +38,7 @@ Infrastructure & Architecture
 - shortcuts galore!
 - Markdown!
   - code blocks
-  - emojis
+  - emojis / memes
   - @s and #s 
 
 ## DevProcess
@@ -58,5 +58,6 @@ Infrastructure & Architecture
   - Ceremonies: Sprint Planning, Daily Sprint (Stand Ups), Sprint Reflection
 - SCRUM
   - Sprints
+  - Story Cards: Points, User Story, Min. Accept Criteria
   - Plan - Code - Build - Test 
   - Digital artifacts 
