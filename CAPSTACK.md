@@ -1,0 +1,57 @@
+# CAPSTONE TECHNOLOGY STACK: Infrastructure & Architecture
+
+## Architecture
+- MVC: MODEL | VIEW | CONTROLLER
+- SPA: Single Page Application 
+- Full Stack
+- RESTful API 
+  - Asynchronous
+  - Middlewares 🫢, Endpoints
+- XaaS: Provision
+- VCS: Version Control System
+- Secrets
+- FREE FREE FREE 
+- NoSQL
+
+## Infrastructure
+- Node.js 
+- Express.js
+- EJS
+- MongoDB (MongoAtlas) 
+- GitHub + Render (PaaS) (secrets) 
+
+# DevEnv
+- npm 
+  - express
+  - mongo
+  - dotenv (learned from Khoi)
+  - nodemon
+  - body-parser
+- vsCode
+  - prettier, emmet live, TODO highlights
+- git
+  - GitForWindows
+  - git clone | pull | branch | status | add | commit -m | push | -set--upstream | ...
+- bash cli 
+  - navigate, touch, mkdir, open directory 
+- shortcuts galore!
+- Markdown!
+  - code blocks
+  - emojis
+  - @s and #s 
+
+## DevProcess
+- GitHub
+  - Collaborators
+  - Secrets
+  - Settings: APP link, deployments
+  - Workflow: Issue => Branch (issN) => P/R => Review => Merge ...
+  - Project Board, Kanban
+  - Issues, verbose: priority, dev branch, assigned, review
+- Agile
+  - Roles: Product Owner, Scrum Master, Dev (Leadership!)
+  - Artifacts: Product Backlog, Sprint Backlog, Burndown Chart
+  - Ceremonies: Sprint Planning, Daily Sprint (Stand Ups), Sprint Reflection
+- SCRUM
+  - Sprints!
+  - 
