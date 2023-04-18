@@ -1,4 +1,5 @@
-# CAPSTONE TECHNOLOGY STACK: Infrastructure & Architecture
+# CAPSTONE TECHNOLOGY STACK: 
+Infrastructure & Architecture
 
 ## Architecture
 - MVC: MODEL | VIEW | CONTROLLER
@@ -45,13 +46,14 @@
   - Collaborators
   - Secrets
   - Settings: APP link, deployments
-  - Workflow: Issue => Branch (issN) => P/R => Review => Merge ...
+  - Workflow: Issue => Branch (issN) => P/R => Review => Resolve Conflicts => Merge => Check for Secrets => TEST...
   - Project Board, Kanban
   - Issues, verbose: priority, dev branch, assigned, review
+  - Code Permalinks 
 - Agile
   - Roles: Product Owner, Scrum Master, Dev (Leadership!)
   - Artifacts: Product Backlog, Sprint Backlog, Burndown Chart
   - Ceremonies: Sprint Planning, Daily Sprint (Stand Ups), Sprint Reflection
 - SCRUM
-  - Sprints!
-  - 
+  - Sprints
+  - Plan - Code - Build - Test 
